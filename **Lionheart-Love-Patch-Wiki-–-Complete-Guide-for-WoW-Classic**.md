@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/f946af4f-6060-4fcc-aafd-e31794ae2dfc
 ![Design a love-themed](https://github.com/user-attachments/assets/5efe4a58-1792-4017-b182-9c994b7a4510)
 ![Character design for](https://github.com/user-attachments/assets/b14018ea-b0fd-4eff-9ee7-a5cc6a5ba428)
 
-### # ### ## ### **Lionheart Love Patch Wiki – Complete Guide for WoW Classic**
+**Lionheart Love Patch Wiki – Complete Guide for WoW Classic**
 
 Welcome to the **Lionheart Love Patch Wiki**! This community-driven project brings **romantic quests, matchmaking mechanics, and seasonal events** to **WoW Classic**, adding a fresh twist to Azeroth. This guide covers **installation, implementation, code examples, and developer contributions**. 💖✨
 
